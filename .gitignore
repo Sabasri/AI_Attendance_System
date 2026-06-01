@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Database (don't upload personal data)
+*.db
+
+# VS Code
+.vscode/
+
+# ML model files (large)
+*.pkl
+trainer/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated PDFs
+*.pdf
